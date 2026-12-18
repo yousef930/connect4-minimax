@@ -1,8 +1,8 @@
 """
 Connect 4  -  Human vs Minimax AI
 =================================
-Run the graphical version :  python connect-4-game.py
-Run the console version   :  python connect-4-game.py --console
+Run the graphical version :  python connect4.py
+Run the console version   :  python connect4.py --console
 
 The file is organised in 5 sections:
     1. Game Configuration
